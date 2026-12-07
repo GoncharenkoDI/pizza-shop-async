@@ -3,9 +3,9 @@ import json
 import pytest
 
 from bot.dispatcher import Dispatcher
-from bot.domain.goods import get_good_type_label, get_goods_types
+from bot.domain.goods import get_goods_type_label, get_goods_types
 from bot.domain.shop_menu import States, build_order_info
-from bot.handlers.good_type_selection import GoodTypeSelection
+from bot.handlers.goods_type_selection import GoodTypeSelection
 from tests.mock import Mock
 from tests.updates import get_chat_id_from_update, get_telegram_id_from_update, updates
 
@@ -120,7 +120,7 @@ async def test_good_type_selection_execution():
         current_good_type = update["callback_query"]["data"]
         current_order_data = []
         send_message_text = build_order_info(
-            [{"goods_type": get_good_type_label(current_good_type)}]
+            [{"goods_type": get_goods_type_label(current_good_type)}]
         )
 
         print(f"send_message_text = {send_message_text}")
