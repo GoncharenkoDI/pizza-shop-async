@@ -299,6 +299,11 @@ def get_goods_types() -> dict:
     return result
 
 
+def get_good_type_label(good_type: str) -> str | None:
+    types: dict = get_goods_types()
+    return types.get(good_type)
+
+
 def get_goods_names(good_type: str) -> dict:
     result = {}
     current = ""

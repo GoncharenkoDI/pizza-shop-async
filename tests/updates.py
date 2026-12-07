@@ -1,19 +1,15 @@
 updates = [
     {
-        "update_id": 366965026,
+        "update_id": 123456780,
         "message": {
             "message_id": 6,
             "from": {
-                "id": 766453001,
+                "id": 123456819,
                 "is_bot": False,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
                 "language_code": "ru",
             },
             "chat": {
-                "id": 766453001,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
+                "id": 123456819,
                 "type": "private",
             },
             "date": 1789224767,
@@ -21,20 +17,16 @@ updates = [
         },
     },
     {
-        "update_id": 366965025,
+        "update_id": 123456781,
         "message": {
             "message_id": 5,
             "from": {
-                "id": 766453001,
+                "id": 123456819,
                 "is_bot": False,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
                 "language_code": "ru",
             },
             "chat": {
-                "id": 766453001,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
+                "id": 123456819,
                 "type": "private",
             },
             "date": 1789224767,
@@ -42,20 +34,16 @@ updates = [
         },
     },
     {
-        "update_id": 366965241,
+        "update_id": 123456782,
         "message": {
             "message_id": 324,
             "from": {
-                "id": 766453001,
+                "id": 123456819,
                 "is_bot": False,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
                 "language_code": "ru",
             },
             "chat": {
-                "id": 766453001,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
+                "id": 123456819,
                 "type": "private",
             },
             "date": 1791381687,
@@ -63,28 +51,22 @@ updates = [
         },
     },
     {
-        "update_id": 366965242,
+        "update_id": 123456783,
         "callback_query": {
             "id": "3291890575729639609",
             "from": {
-                "id": 766453001,
+                "id": 123456819,
                 "is_bot": False,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
                 "language_code": "ru",
             },
             "message": {
                 "message_id": 326,
                 "from": {
-                    "id": 8669703310,
+                    "id": 123456819,
                     "is_bot": True,
-                    "first_name": "Гончаренко Д.І. бот",
-                    "username": "hdi_lesson_bot",
                 },
                 "chat": {
-                    "id": 766453001,
-                    "first_name": "Дмитро",
-                    "last_name": "Гончаренко",
+                    "id": 123456819,
                     "type": "private",
                 },
                 "date": 1791381687,
@@ -112,23 +94,19 @@ updates = [
         },
     },
     {
-        "update_id": 366965243,
+        "update_id": 123456784,
         "callback_query": {
             "id": "3291890575029957069",
             "from": {
-                "id": 766453001,
+                "id": 123456819,
                 "is_bot": False,
-                "first_name": "Дмитро",
-                "last_name": "Гончаренко",
                 "language_code": "ru",
             },
             "message": {
                 "message_id": 327,
                 "from": {
-                    "id": 8669703310,
+                    "id": 123456819,
                     "is_bot": True,
-                    "first_name": "Гончаренко Д.І. бот",
-                    "username": "hdi_lesson_bot",
                 },
                 "chat": {
                     "id": 766453001,
@@ -165,7 +143,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965244,
+        "update_id": 123456785,
         "callback_query": {
             "id": "3291890573228239496",
             "from": {
@@ -210,7 +188,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965245,
+        "update_id": 123456786,
         "callback_query": {
             "id": "3291890577428697347",
             "from": {
@@ -250,7 +228,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965246,
+        "update_id": 123456787,
         "message": {
             "message_id": 331,
             "from": {
@@ -271,7 +249,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965247,
+        "update_id": 123456788,
         "callback_query": {
             "id": "3291890574115718310",
             "from": {
@@ -320,7 +298,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965248,
+        "update_id": 123456789,
         "callback_query": {
             "id": "3291890574876534470",
             "from": {
@@ -373,7 +351,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965249,
+        "update_id": 123456790,
         "callback_query": {
             "id": "3291890574795588469",
             "from": {
@@ -418,7 +396,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965250,
+        "update_id": 123456791,
         "callback_query": {
             "id": "3291890574750010318",
             "from": {
@@ -458,7 +436,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965251,
+        "update_id": 123456792,
         "message": {
             "message_id": 338,
             "from": {
@@ -479,7 +457,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965252,
+        "update_id": 123456793,
         "callback_query": {
             "id": "3291890577305615337",
             "from": {
@@ -528,7 +506,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965253,
+        "update_id": 123456794,
         "callback_query": {
             "id": "3291890576521026136",
             "from": {
@@ -581,7 +559,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965254,
+        "update_id": 123456795,
         "callback_query": {
             "id": "3291890575412451871",
             "from": {
@@ -626,7 +604,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965255,
+        "update_id": 123456796,
         "callback_query": {
             "id": "3291890574537561746",
             "from": {
@@ -666,7 +644,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965256,
+        "update_id": 123456797,
         "message": {
             "message_id": 345,
             "from": {
@@ -687,7 +665,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965257,
+        "update_id": 123456798,
         "callback_query": {
             "id": "3291890577112945562",
             "from": {
@@ -736,7 +714,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965258,
+        "update_id": 123456799,
         "callback_query": {
             "id": "3291890574522018690",
             "from": {
@@ -789,7 +767,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965259,
+        "update_id": 123456800,
         "callback_query": {
             "id": "3291890576422690968",
             "from": {
@@ -834,7 +812,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965260,
+        "update_id": 123456801,
         "callback_query": {
             "id": "3291890576858941556",
             "from": {
@@ -874,7 +852,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965261,
+        "update_id": 123456802,
         "message": {
             "message_id": 352,
             "from": {
@@ -895,7 +873,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965262,
+        "update_id": 123456803,
         "callback_query": {
             "id": "3291890577350230035",
             "from": {
@@ -944,7 +922,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965263,
+        "update_id": 123456803,
         "callback_query": {
             "id": "3291890574617155303",
             "from": {
@@ -997,7 +975,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965264,
+        "update_id": 123456804,
         "callback_query": {
             "id": "3291890575494223803",
             "from": {
@@ -1042,7 +1020,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965265,
+        "update_id": 123456805,
         "callback_query": {
             "id": "3291890573446508298",
             "from": {
@@ -1082,7 +1060,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965266,
+        "update_id": 123456806,
         "message": {
             "message_id": 359,
             "from": {
@@ -1103,7 +1081,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965267,
+        "update_id": 123456807,
         "callback_query": {
             "id": "3291890576803278787",
             "from": {
@@ -1152,7 +1130,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965268,
+        "update_id": 123456808,
         "callback_query": {
             "id": "3291890574429862493",
             "from": {
@@ -1205,7 +1183,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965269,
+        "update_id": 123456809,
         "callback_query": {
             "id": "3291890577289634538",
             "from": {
@@ -1250,7 +1228,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965270,
+        "update_id": 123456809,
         "callback_query": {
             "id": "3291890575953211328",
             "from": {
@@ -1290,7 +1268,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965271,
+        "update_id": 123456810,
         "message": {
             "message_id": 366,
             "from": {
@@ -1311,7 +1289,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965272,
+        "update_id": 123456811,
         "callback_query": {
             "id": "3291890575347925681",
             "from": {
@@ -1360,7 +1338,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965273,
+        "update_id": 123456812,
         "callback_query": {
             "id": "3291890574779849276",
             "from": {
@@ -1413,7 +1391,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965274,
+        "update_id": 123456813,
         "callback_query": {
             "id": "3291890574687801674",
             "from": {
@@ -1458,7 +1436,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965275,
+        "update_id": 123456814,
         "callback_query": {
             "id": "3291890576540249663",
             "from": {
@@ -1498,7 +1476,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965276,
+        "update_id": 123456815,
         "message": {
             "message_id": 373,
             "from": {
@@ -1519,7 +1497,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965277,
+        "update_id": 123456816,
         "callback_query": {
             "id": "3291890575020759301",
             "from": {
@@ -1568,7 +1546,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965278,
+        "update_id": 123456817,
         "callback_query": {
             "id": "3291890576786441353",
             "from": {
@@ -1621,7 +1599,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965279,
+        "update_id": 123456818,
         "callback_query": {
             "id": "3291890574318123889",
             "from": {
@@ -1666,7 +1644,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965280,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890577258082020",
             "from": {
@@ -1706,7 +1684,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965281,
+        "update_id": 123456819,
         "message": {
             "message_id": 380,
             "from": {
@@ -1727,7 +1705,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965282,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890573887084491",
             "from": {
@@ -1776,7 +1754,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965283,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890575487397932",
             "from": {
@@ -1829,7 +1807,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965284,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890574003465801",
             "from": {
@@ -1874,7 +1852,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965285,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890574549200929",
             "from": {
@@ -1914,7 +1892,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965286,
+        "update_id": 123456819,
         "message": {
             "message_id": 387,
             "from": {
@@ -1935,7 +1913,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965287,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890573755691398",
             "from": {
@@ -1984,7 +1962,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965288,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890573965539121",
             "from": {
@@ -2037,7 +2015,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965289,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890574577723719",
             "from": {
@@ -2082,7 +2060,7 @@ updates = [
         },
     },
     {
-        "update_id": 366965290,
+        "update_id": 123456819,
         "callback_query": {
             "id": "3291890575556033699",
             "from": {
@@ -2119,6 +2097,86 @@ updates = [
             },
             "chat_instance": "-6286455501612302882",
             "data": "approval",
+        },
+    },
+    {
+        "update_id": 123456820,
+        "callback_query": {
+            "id": "3291890575556033699",
+            "from": {
+                "id": 766453001,
+                "is_bot": False,
+                "first_name": "Дмитро",
+                "last_name": "Гончаренко",
+                "language_code": "ru",
+            },
+            "message": {
+                "message_id": 392,
+                "from": {
+                    "id": 8669703310,
+                    "is_bot": True,
+                    "first_name": "Гончаренко Д.І. бот",
+                    "username": "hdi_lesson_bot",
+                },
+                "chat": {
+                    "id": 766453001,
+                    "first_name": "Дмитро",
+                    "last_name": "Гончаренко",
+                    "type": "private",
+                },
+                "date": 1792555201,
+                "text": "Ви обрали:\n                піцу - Вегетаріанська,\n                розмір - Маленька (25 см.),\n                напій - Без напою",
+                "reply_markup": {
+                    "inline_keyboard": [
+                        [
+                            {"text": "Підтвердити", "callback_data": "approval"},
+                            {"text": "Відмова", "callback_data": "cancel"},
+                        ]
+                    ]
+                },
+            },
+            "chat_instance": "-6286455501612302882",
+            "data": "drink",
+        },
+    },
+    {
+        "update_id": 123456820,
+        "callback_query": {
+            "id": "3291890575556033699",
+            "from": {
+                "id": 766453001,
+                "is_bot": False,
+                "first_name": "Дмитро",
+                "last_name": "Гончаренко",
+                "language_code": "ru",
+            },
+            "message": {
+                "message_id": 392,
+                "from": {
+                    "id": 8669703310,
+                    "is_bot": True,
+                    "first_name": "Гончаренко Д.І. бот",
+                    "username": "hdi_lesson_bot",
+                },
+                "chat": {
+                    "id": 766453001,
+                    "first_name": "Дмитро",
+                    "last_name": "Гончаренко",
+                    "type": "private",
+                },
+                "date": 1792555201,
+                "text": "Ви обрали:\n                піцу - Вегетаріанська,\n                розмір - Маленька (25 см.),\n                напій - Без напою",
+                "reply_markup": {
+                    "inline_keyboard": [
+                        [
+                            {"text": "Підтвердити", "callback_data": "approval"},
+                            {"text": "Відмова", "callback_data": "cancel"},
+                        ]
+                    ]
+                },
+            },
+            "chat_instance": "-6286455501612302882",
+            "data": "pizza",
         },
     },
 ]
