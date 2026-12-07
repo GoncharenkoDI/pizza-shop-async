@@ -33,7 +33,7 @@ def build_inline_keyboard(menu: dict) -> list:
 
 
 def build_order_info(order_data: list[dict]) -> str:
-    goods = []
+    goods = ["Ваше замовлення:"]
     for order_item in order_data:
         fields = [
             f"{label}: {order_item[key]}"
@@ -41,6 +41,7 @@ def build_order_info(order_data: list[dict]) -> str:
             if order_item.get(key) not in (None, "")
         ]
         goods.append(", ".join(fields))
+        goods[-1] = f"Додається товар:\n{goods[-1]}"
     return "\n".join(goods)
 
 

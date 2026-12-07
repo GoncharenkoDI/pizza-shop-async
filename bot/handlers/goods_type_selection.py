@@ -1,7 +1,7 @@
 import asyncio
 import json
 
-from bot.domain.goods import get_good_type_label, get_goods_names, get_goods_types
+from bot.domain.goods import get_goods_type_label, get_goods_names, get_goods_types
 from bot.domain.messenger import Messenger
 from bot.domain.shop_menu import (
     States,
@@ -44,10 +44,10 @@ class GoodTypeSelection(Handler):
         callback_query_id: str = update["callback_query"]["id"]
         chat_id = update["callback_query"]["message"]["chat"]["id"]
         message_id = update["callback_query"]["message"]["message_id"]
-        good_type: str = update["callback_query"]["data"]
+        goods_type: str = update["callback_query"]["data"]
         order_data.append(
             {
-                "goods_type": get_good_type_label(good_type),
+                "goods_type": get_goods_type_label(goods_type),
                 # "goods_type_label": None,
                 # "goods_name": None,
                 # "goods_label": None,
@@ -70,7 +70,7 @@ class GoodTypeSelection(Handler):
                 reply_markup=json.dumps(
                     {
                         "inline_keyboard": build_inline_keyboard(
-                            get_goods_names(good_type)
+                            get_goods_names(goods_type)
                         )
                     }
                 ),
